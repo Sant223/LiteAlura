@@ -1,0 +1,11 @@
+package com.santi.LiteAlura.model;
+
+import com.fasterxml.jackson.annotation.JsonAlias;
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+
+@JsonIgnoreProperties
+public record AuthorData(
+        @JsonAlias("birth_year") Integer birthYear,
+        @JsonAlias("death_year") Integer deathYear,
+        @JsonAlias("name") String name) {
+}
