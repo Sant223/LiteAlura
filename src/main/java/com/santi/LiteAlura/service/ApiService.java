@@ -6,7 +6,7 @@ import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 
-public class ApiService {
+public class ApiService { //Conexion a la Api mediante HttpRequest y HttpResponse
 
     public String connection(String url) {
         HttpClient client = HttpClient.newHttpClient();
